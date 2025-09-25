@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Paytone+One&display=swap');
+
+
+body {
+  font-family: 'Paytone One', sans-serif;
+}
+
+.city-list {
+  border-radius: 1.5rem;
+}
