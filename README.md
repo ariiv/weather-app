@@ -10,6 +10,9 @@ Simple and minimalistic Vue + Nuxt weather application that allows users to sear
 * Cache weather results to avoid multiple API calls for the same city
 * Page indexing so when a user opens the page from another browser with a city ID, it will show results directly
 
+## Prototype
+There also was created Figma design prototype for this app: https://www.figma.com/design/UXJcGi54rHrScr6AtouMHI/weather-app?node-id=0-1&t=xHha7jonIVlK2wbs-1 
+
 ## Setup
 
 1. Clone the repository
